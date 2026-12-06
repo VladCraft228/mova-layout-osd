@@ -40,7 +40,8 @@ detected from the same per-keyboard snapshot, read directly from Hyprland's
 local command socket every 60 ms (short-circuited when unchanged). If the socket
 is temporarily unavailable, the plugin falls back to `hyprctl -j devices` every
 150 ms and retries the socket automatically. New keyboards establish their
-baseline silently. The OSD stays visible for 650 ms.
+baseline silently. Replies are parsed incrementally before peer-close cleanup.
+The OSD stays visible for 650 ms.
 
 ## Remove
 
